@@ -1,0 +1,2378 @@
+[
+ {
+  "day": 1,
+  "date": "2026-12-03",
+  "time": "18:30",
+  "dueAt": "2026-12-03T18:30:00+01:00",
+  "lang": "fr",
+  "kind": "reel",
+  "topic": "t01",
+  "channelId": "6b0f37f48541f09ecb102b73",
+  "text": "5 photos à envoyer à ChatGPT (tu vas t'en servir tous les jours) 📸\n\n1. Ton frigo → « Je cuisine quoi avec ça ? » : des recettes avec ce que tu as déjà.\n2. Un voyant allumé sur ton tableau de bord → ce qu'il veut dire et s'il faut s'arrêter. En cas de doute, appelle un garage.\n3. Ta plante qui dépérit → le diagnostic et quoi faire.\n4. L'addition du resto → qui doit combien, en 5 secondes.\n5. L'étiquette d'un vêtement → les symboles de lavage traduits.\n\nMarche aussi avec Claude et Gemini.\n📌 Enregistre pour cette semaine, et suis le compte pour 1 astuce IA par jour.\n\n#ia #chatgpt #astuce #lifehack #astucesduquotidien",
+  "assets": [
+   {
+    "video": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/reel3/reel3_fr.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 1,
+  "date": "2026-12-03",
+  "time": "12:15",
+  "dueAt": "2026-12-03T12:15:00+01:00",
+  "lang": "fr",
+  "kind": "carousel",
+  "topic": "t02",
+  "channelId": "6b0f37f48541f09ecb102b73",
+  "text": "En voyage, envoie ces 4 photos à ChatGPT ✈️\n\n1. Un menu en langue étrangère → chaque plat traduit et expliqué.\n2. Un panneau → traduit en 2 secondes.\n3. Un plan de métro → ton trajet jusqu'à l'hôtel.\n4. La notice d'un médicament → traduite. Fais toujours confirmer la posologie par un pharmacien.\n\nMarche aussi avec Claude et Gemini.\n📌 Enregistre pour ton prochain voyage.\n\n#ia #chatgpt #voyage #astuce #lifehack",
+  "assets": [
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t02/t02_carrousel_fr_1.jpg",
+     "metadata": {
+      "altText": "En voyage, envoie ça à ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t02/t02_carrousel_fr_2.jpg",
+     "metadata": {
+      "altText": "En voyage, envoie ça à ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t02/t02_carrousel_fr_3.jpg",
+     "metadata": {
+      "altText": "En voyage, envoie ça à ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t02/t02_carrousel_fr_4.jpg",
+     "metadata": {
+      "altText": "En voyage, envoie ça à ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t02/t02_carrousel_fr_5.jpg",
+     "metadata": {
+      "altText": "En voyage, envoie ça à ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t02/t02_carrousel_fr_6.jpg",
+     "metadata": {
+      "altText": "En voyage, envoie ça à ChatGPT"
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 1,
+  "date": "2026-12-03",
+  "time": "23:30",
+  "dueAt": "2026-12-03T23:30:00+01:00",
+  "lang": "en",
+  "kind": "reel",
+  "topic": "t01",
+  "channelId": "6b0f37778541f09ecb101d18",
+  "text": "5 photos to send to ChatGPT (you'll use this every day) 📸\n\n1. Your fridge → \"What can I cook with this?\": recipes from what you already have.\n2. A dashboard warning light → what it means and whether to pull over. When in doubt, call a mechanic.\n3. A dying plant → the diagnosis and the fix.\n4. The restaurant bill → who owes what, in 5 seconds.\n5. A clothing label → laundry symbols decoded.\n\nWorks with Claude and Gemini too.\n📌 Save this for the week, and follow for 1 AI tip a day.\n\n#ai #chatgpt #lifehacks #aitools #tipsandtricks",
+  "assets": [
+   {
+    "video": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/reel3/reel3_en.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 1,
+  "date": "2026-12-03",
+  "time": "15:00",
+  "dueAt": "2026-12-03T15:00:00+01:00",
+  "lang": "en",
+  "kind": "carousel",
+  "topic": "t02",
+  "channelId": "6b0f37778541f09ecb101d18",
+  "text": "Traveling? Send these 4 photos to ChatGPT ✈️\n\n1. A menu in another language → every dish translated and explained.\n2. A street sign → translated in 2 seconds.\n3. A metro map → your route to the hotel.\n4. A medicine leaflet → translated. Always confirm the dose with a pharmacist.\n\nWorks with Claude and Gemini too.\n📌 Save this for your next trip.\n\n#ai #chatgpt #travelhacks #lifehacks #aitools",
+  "assets": [
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t02/t02_carrousel_en_1.jpg",
+     "metadata": {
+      "altText": "Traveling? Send this to ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t02/t02_carrousel_en_2.jpg",
+     "metadata": {
+      "altText": "Traveling? Send this to ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t02/t02_carrousel_en_3.jpg",
+     "metadata": {
+      "altText": "Traveling? Send this to ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t02/t02_carrousel_en_4.jpg",
+     "metadata": {
+      "altText": "Traveling? Send this to ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t02/t02_carrousel_en_5.jpg",
+     "metadata": {
+      "altText": "Traveling? Send this to ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t02/t02_carrousel_en_6.jpg",
+     "metadata": {
+      "altText": "Traveling? Send this to ChatGPT"
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 2,
+  "date": "2026-12-04",
+  "time": "18:30",
+  "dueAt": "2026-12-04T18:30:00+01:00",
+  "lang": "fr",
+  "kind": "reel",
+  "topic": "t08",
+  "channelId": "6b0f37f48541f09ecb102b73",
+  "text": "L'IA trouve LE cadeau de Noël en 30 secondes 🎁\n\n1. Décris la personne + ton budget → 5 idées personnalisées.\n2. « Rien de matériel, plutôt une expérience. »\n3. « Écris un petit mot à mettre avec. »\n4. En retard ? « Idées à acheter près de chez moi demain. »\n\nMarche aussi avec Claude et Gemini.\n📤 Envoie ça à celui qui fait ses cadeaux le 24.\n\n#ia #chatgpt #noel #cadeau #astuce",
+  "assets": [
+   {
+    "video": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t08/t08_fr.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 2,
+  "date": "2026-12-04",
+  "time": "12:15",
+  "dueAt": "2026-12-04T12:15:00+01:00",
+  "lang": "fr",
+  "kind": "carousel",
+  "topic": "t07",
+  "channelId": "6b0f37f48541f09ecb102b73",
+  "text": "Fais effacer tes données d'Internet : l'IA écrit les demandes pour toi 🧹\n\n1. « Écris une demande d'effacement RGPD pour ce site. »\n2. « Quels types de sites ont sûrement mes données ? »\n3. « Fais la même demande pour ces 10 sites. »\n4. Pas de réponse ? Il rédige la relance, puis t'explique comment porter plainte.\n\nLe RGPD te donne le droit de demander l'effacement de tes données (article 17), et l'entreprise doit répondre dans un délai d'un mois. Sans réponse, tu peux saisir la CNIL (en Suisse : le PFPDT).\n\n📌 Enregistre pour t'y mettre ce week-end.\n\n#ia #chatgpt #rgpd #vieprivee #astuce",
+  "assets": [
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t07/t07_carrousel_fr_1.jpg",
+     "metadata": {
+      "altText": "Fais effacer tes données d'Internet"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t07/t07_carrousel_fr_2.jpg",
+     "metadata": {
+      "altText": "Fais effacer tes données d'Internet"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t07/t07_carrousel_fr_3.jpg",
+     "metadata": {
+      "altText": "Fais effacer tes données d'Internet"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t07/t07_carrousel_fr_4.jpg",
+     "metadata": {
+      "altText": "Fais effacer tes données d'Internet"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t07/t07_carrousel_fr_5.jpg",
+     "metadata": {
+      "altText": "Fais effacer tes données d'Internet"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t07/t07_carrousel_fr_6.jpg",
+     "metadata": {
+      "altText": "Fais effacer tes données d'Internet"
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 2,
+  "date": "2026-12-04",
+  "time": "23:30",
+  "dueAt": "2026-12-04T23:30:00+01:00",
+  "lang": "en",
+  "kind": "reel",
+  "topic": "t08",
+  "channelId": "6b0f37778541f09ecb101d18",
+  "text": "AI finds THE perfect gift in 30 seconds 🎁\n\n1. Describe the person + your budget → 5 personal ideas.\n2. \"Nothing physical, more of an experience.\"\n3. \"Write a short note to go with it.\"\n4. Running late? \"Ideas I can buy locally tomorrow.\"\n\nWorks with Claude and Gemini too.\n📤 Send this to the friend who shops on Dec 24.\n\n#ai #chatgpt #christmasgifts #giftideas #aitools",
+  "assets": [
+   {
+    "video": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t08/t08_en.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 2,
+  "date": "2026-12-04",
+  "time": "15:00",
+  "dueAt": "2026-12-04T15:00:00+01:00",
+  "lang": "en",
+  "kind": "carousel",
+  "topic": "t07",
+  "channelId": "6b0f37778541f09ecb101d18",
+  "text": "Get your data wiped off the web: AI writes the requests for you 🧹\n\n1. \"Write a data deletion request for this site.\"\n2. \"What kinds of sites probably have my data?\"\n3. \"Write the same request for these 10 sites.\"\n4. No reply? It drafts the follow-up and explains how to complain.\n\nIn the EU and UK, GDPR gives you the right to erasure, and companies must reply within a month. California residents have similar deletion rights under the CCPA.\n\n📌 Save this for the weekend.\n\n#ai #chatgpt #privacy #gdpr #aitools",
+  "assets": [
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t07/t07_carrousel_en_1.jpg",
+     "metadata": {
+      "altText": "Get your data wiped off the web"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t07/t07_carrousel_en_2.jpg",
+     "metadata": {
+      "altText": "Get your data wiped off the web"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t07/t07_carrousel_en_3.jpg",
+     "metadata": {
+      "altText": "Get your data wiped off the web"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t07/t07_carrousel_en_4.jpg",
+     "metadata": {
+      "altText": "Get your data wiped off the web"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t07/t07_carrousel_en_5.jpg",
+     "metadata": {
+      "altText": "Get your data wiped off the web"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t07/t07_carrousel_en_6.jpg",
+     "metadata": {
+      "altText": "Get your data wiped off the web"
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 3,
+  "date": "2026-12-05",
+  "time": "18:30",
+  "dueAt": "2026-12-05T18:30:00+01:00",
+  "lang": "fr",
+  "kind": "reel",
+  "topic": "t06",
+  "channelId": "6b0f37f48541f09ecb102b73",
+  "text": "Ton Wi-Fi rame ? Envoie ces 4 captures à ChatGPT 📶\n\n1. Ton test de débit → il te dit si c'est normal par rapport à ton offre.\n2. Une photo de ta pièce → le meilleur emplacement pour la box.\n3. La page de réglages de ta box → quoi changer, expliqué simplement.\n4. La liste des appareils connectés → repère ceux que tu ne connais pas.\n\nMarche aussi avec Claude et Gemini.\n📌 Enregistre pour la prochaine fois que ça coupe.\n\n#ia #chatgpt #wifi #astuce #lifehack",
+  "assets": [
+   {
+    "video": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t06/t06_fr.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 3,
+  "date": "2026-12-05",
+  "time": "12:15",
+  "dueAt": "2026-12-05T12:15:00+01:00",
+  "lang": "fr",
+  "kind": "carousel",
+  "topic": "t10",
+  "channelId": "6b0f37f48541f09ecb102b73",
+  "text": "Ton PC rame ? Montre ces 3 captures à ChatGPT 💻\n\n1. Le gestionnaire des tâches (Ctrl + Maj + Échap) → le programme qui ralentit tout.\n2. L'onglet « Démarrage » → ceux que tu peux désactiver sans risque.\n3. Le stockage → ce que tu peux supprimer pour libérer de la place.\n\nDemande-lui toujours si un programme est sûr à désactiver avant de le faire.\n📌 Enregistre pour la prochaine fois que ton PC rame.\n\n#ia #chatgpt #pc #astuce #informatique",
+  "assets": [
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t10/t10_carrousel_fr_1.jpg",
+     "metadata": {
+      "altText": "Ton PC rame ? Montre-le à ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t10/t10_carrousel_fr_2.jpg",
+     "metadata": {
+      "altText": "Ton PC rame ? Montre-le à ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t10/t10_carrousel_fr_3.jpg",
+     "metadata": {
+      "altText": "Ton PC rame ? Montre-le à ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t10/t10_carrousel_fr_4.jpg",
+     "metadata": {
+      "altText": "Ton PC rame ? Montre-le à ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t10/t10_carrousel_fr_5.jpg",
+     "metadata": {
+      "altText": "Ton PC rame ? Montre-le à ChatGPT"
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 3,
+  "date": "2026-12-05",
+  "time": "23:30",
+  "dueAt": "2026-12-05T23:30:00+01:00",
+  "lang": "en",
+  "kind": "reel",
+  "topic": "t06",
+  "channelId": "6b0f37778541f09ecb101d18",
+  "text": "Slow Wi-Fi? Send these 4 screenshots to ChatGPT 📶\n\n1. Your speed test → is it normal for your plan?\n2. A photo of your room → the best spot for the router.\n3. Your router settings page → what to change, in plain words.\n4. Your connected-devices list → spot anything you don't recognize.\n\nWorks with Claude and Gemini too.\n📌 Save this for the next time it drops.\n\n#ai #chatgpt #wifi #techhacks #lifehacks",
+  "assets": [
+   {
+    "video": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t06/t06_en.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 3,
+  "date": "2026-12-05",
+  "time": "15:00",
+  "dueAt": "2026-12-05T15:00:00+01:00",
+  "lang": "en",
+  "kind": "carousel",
+  "topic": "t10",
+  "channelId": "6b0f37778541f09ecb101d18",
+  "text": "Slow PC? Show these 3 screenshots to ChatGPT 💻\n\n1. Task Manager (Ctrl + Shift + Esc) → the app slowing everything down.\n2. The Startup tab → what you can safely disable.\n3. Storage → what you can delete to free up space.\n\nAlways ask whether something is safe to disable before you do it.\n📌 Save this for the next time your PC lags.\n\n#ai #chatgpt #pctips #techhacks #aitools",
+  "assets": [
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t10/t10_carrousel_en_1.jpg",
+     "metadata": {
+      "altText": "Slow PC? Show it to ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t10/t10_carrousel_en_2.jpg",
+     "metadata": {
+      "altText": "Slow PC? Show it to ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t10/t10_carrousel_en_3.jpg",
+     "metadata": {
+      "altText": "Slow PC? Show it to ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t10/t10_carrousel_en_4.jpg",
+     "metadata": {
+      "altText": "Slow PC? Show it to ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t10/t10_carrousel_en_5.jpg",
+     "metadata": {
+      "altText": "Slow PC? Show it to ChatGPT"
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 4,
+  "date": "2026-12-06",
+  "time": "18:30",
+  "dueAt": "2026-12-06T18:30:00+01:00",
+  "lang": "fr",
+  "kind": "reel",
+  "topic": "t05",
+  "channelId": "6b0f37f48541f09ecb102b73",
+  "text": "Donne ta date de naissance à ChatGPT et demande-lui ces 4 choses 🎂\n\n1. Ce qui s'est passé dans le monde ce jour-là.\n2. La chanson n°1 cette semaine-là.\n3. Le prix d'une baguette cette année-là.\n4. Le nombre exact de jours que tu as vécus.\n\nL'IA peut se tromper sur certains détails : vérifie avant de partager.\n📤 Envoie ça à quelqu'un qui fête bientôt son anniversaire.\n\n#ia #chatgpt #anniversaire #fun #astuce",
+  "assets": [
+   {
+    "video": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t05/t05_fr.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 4,
+  "date": "2026-12-06",
+  "time": "12:15",
+  "dueAt": "2026-12-06T12:15:00+01:00",
+  "lang": "fr",
+  "kind": "carousel",
+  "topic": "t04",
+  "channelId": "6b0f37f48541f09ecb102b73",
+  "text": "Teste ton idée de business sur 100 faux clients, gratuitement 🧪\n\n1. « Joue 100 clients différents face à mon idée : … »\n2. « Quelles objections reviennent le plus ? »\n3. « Combien serais-tu prêt à payer, et pourquoi ? »\n4. « Qui est le client le plus enthousiaste ? »\n\n⚠️ C'est une simulation, pas une vraie étude de marché : utilise-la pour préparer tes questions, puis vérifie avec de vraies personnes.\n\n📌 Enregistre pour ta prochaine idée.\n\n#ia #chatgpt #entrepreneur #business #astuce",
+  "assets": [
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t04/t04_carrousel_fr_1.jpg",
+     "metadata": {
+      "altText": "Teste ton idée sur 100 faux clients"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t04/t04_carrousel_fr_2.jpg",
+     "metadata": {
+      "altText": "Teste ton idée sur 100 faux clients"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t04/t04_carrousel_fr_3.jpg",
+     "metadata": {
+      "altText": "Teste ton idée sur 100 faux clients"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t04/t04_carrousel_fr_4.jpg",
+     "metadata": {
+      "altText": "Teste ton idée sur 100 faux clients"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t04/t04_carrousel_fr_5.jpg",
+     "metadata": {
+      "altText": "Teste ton idée sur 100 faux clients"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t04/t04_carrousel_fr_6.jpg",
+     "metadata": {
+      "altText": "Teste ton idée sur 100 faux clients"
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 4,
+  "date": "2026-12-06",
+  "time": "23:30",
+  "dueAt": "2026-12-06T23:30:00+01:00",
+  "lang": "en",
+  "kind": "reel",
+  "topic": "t05",
+  "channelId": "6b0f37778541f09ecb101d18",
+  "text": "Give ChatGPT your birthday and ask it these 4 things 🎂\n\n1. What happened in the world that day.\n2. The #1 song that week.\n3. What a gallon of milk cost that year.\n4. Exactly how many days you've been alive.\n\nAI can get details wrong, so double-check before you share.\n📤 Send this to someone with a birthday coming up.\n\n#ai #chatgpt #birthday #funfacts #aitools",
+  "assets": [
+   {
+    "video": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t05/t05_en.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 4,
+  "date": "2026-12-06",
+  "time": "15:00",
+  "dueAt": "2026-12-06T15:00:00+01:00",
+  "lang": "en",
+  "kind": "carousel",
+  "topic": "t04",
+  "channelId": "6b0f37778541f09ecb101d18",
+  "text": "Test your business idea on 100 fake customers, for free 🧪\n\n1. \"Play 100 different customers reacting to my idea: …\"\n2. \"Which objections come up most?\"\n3. \"How much would you pay, and why?\"\n4. \"Who's the most excited customer?\"\n\n⚠️ It's a simulation, not real market research: use it to sharpen your questions, then check with real people.\n\n📌 Save this for your next idea.\n\n#ai #chatgpt #entrepreneur #startup #aitools",
+  "assets": [
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t04/t04_carrousel_en_1.jpg",
+     "metadata": {
+      "altText": "Test your idea on 100 fake buyers"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t04/t04_carrousel_en_2.jpg",
+     "metadata": {
+      "altText": "Test your idea on 100 fake buyers"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t04/t04_carrousel_en_3.jpg",
+     "metadata": {
+      "altText": "Test your idea on 100 fake buyers"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t04/t04_carrousel_en_4.jpg",
+     "metadata": {
+      "altText": "Test your idea on 100 fake buyers"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t04/t04_carrousel_en_5.jpg",
+     "metadata": {
+      "altText": "Test your idea on 100 fake buyers"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t04/t04_carrousel_en_6.jpg",
+     "metadata": {
+      "altText": "Test your idea on 100 fake buyers"
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 5,
+  "date": "2026-12-07",
+  "time": "18:30",
+  "dueAt": "2026-12-07T18:30:00+01:00",
+  "lang": "fr",
+  "kind": "reel",
+  "topic": "t03",
+  "channelId": "6b0f37f48541f09ecb102b73",
+  "text": "Vends tes affaires avec ChatGPT (annonce + prix en 30 secondes) 💸\n\n1. Envoie 3 photos de l'objet → il écrit l'annonce complète.\n2. Demande une fourchette de prix pour Vinted ou Leboncoin.\n3. Fais-lui écrire 3 titres accrocheurs.\n4. Une offre trop basse ? Il rédige une réponse polie pour négocier.\n\nMarche aussi avec Claude et Gemini.\n📌 Enregistre pour ton prochain tri.\n\n#ia #chatgpt #vinted #astuce #argent",
+  "assets": [
+   {
+    "video": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t03/t03_fr.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 5,
+  "date": "2026-12-07",
+  "time": "12:15",
+  "dueAt": "2026-12-07T12:15:00+01:00",
+  "lang": "fr",
+  "kind": "carousel",
+  "topic": "t14",
+  "channelId": "6b0f37f48541f09ecb102b73",
+  "text": "Tu paies trop ? Montre ces 3 documents à ChatGPT 💸\n\n1. Ta facture de téléphone ou d'internet → les options que tu paies sans t'en servir.\n2. Ton relevé bancaire → la liste de tes abonnements, même les oubliés.\n3. Ton contrat → le préavis et la lettre de résiliation prête à envoyer.\n\n⚠️ Avant d'envoyer, masque ton nom, ton adresse, ton IBAN et tes numéros de compte.\n📌 Enregistre pour ton prochain point budget.\n\n#ia #chatgpt #budget #argent #astuce",
+  "assets": [
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t14/t14_carrousel_fr_1.jpg",
+     "metadata": {
+      "altText": "Tu paies trop ? Montre ça à ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t14/t14_carrousel_fr_2.jpg",
+     "metadata": {
+      "altText": "Tu paies trop ? Montre ça à ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t14/t14_carrousel_fr_3.jpg",
+     "metadata": {
+      "altText": "Tu paies trop ? Montre ça à ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t14/t14_carrousel_fr_4.jpg",
+     "metadata": {
+      "altText": "Tu paies trop ? Montre ça à ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t14/t14_carrousel_fr_5.jpg",
+     "metadata": {
+      "altText": "Tu paies trop ? Montre ça à ChatGPT"
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 5,
+  "date": "2026-12-07",
+  "time": "23:30",
+  "dueAt": "2026-12-07T23:30:00+01:00",
+  "lang": "en",
+  "kind": "reel",
+  "topic": "t03",
+  "channelId": "6b0f37778541f09ecb101d18",
+  "text": "Sell your stuff with ChatGPT (listing + price in 30 seconds) 💸\n\n1. Send 3 photos → it writes the full listing.\n2. Ask for a price range for eBay or Marketplace.\n3. Get 3 eye-catching titles.\n4. Lowball offer? It drafts a polite counter.\n\nWorks with Claude and Gemini too.\n📌 Save this for your next declutter.\n\n#ai #chatgpt #sidehustle #declutter #aitools",
+  "assets": [
+   {
+    "video": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t03/t03_en.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 5,
+  "date": "2026-12-07",
+  "time": "15:00",
+  "dueAt": "2026-12-07T15:00:00+01:00",
+  "lang": "en",
+  "kind": "carousel",
+  "topic": "t14",
+  "channelId": "6b0f37778541f09ecb101d18",
+  "text": "Overpaying? Show these 3 documents to ChatGPT 💸\n\n1. Your phone or internet bill → add-ons you pay for but never use.\n2. Your bank statement → every subscription, even the forgotten ones.\n3. Your contract → the notice period and a ready-to-send cancellation letter.\n\n⚠️ Before sending, blur your name, address and account numbers.\n📌 Save this for your next budget check.\n\n#ai #chatgpt #budgeting #moneyhacks #aitools",
+  "assets": [
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t14/t14_carrousel_en_1.jpg",
+     "metadata": {
+      "altText": "Overpaying? Show this to ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t14/t14_carrousel_en_2.jpg",
+     "metadata": {
+      "altText": "Overpaying? Show this to ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t14/t14_carrousel_en_3.jpg",
+     "metadata": {
+      "altText": "Overpaying? Show this to ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t14/t14_carrousel_en_4.jpg",
+     "metadata": {
+      "altText": "Overpaying? Show this to ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t14/t14_carrousel_en_5.jpg",
+     "metadata": {
+      "altText": "Overpaying? Show this to ChatGPT"
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 6,
+  "date": "2026-12-08",
+  "time": "18:30",
+  "dueAt": "2026-12-08T18:30:00+01:00",
+  "lang": "fr",
+  "kind": "reel",
+  "topic": "t09",
+  "channelId": "6b0f37f48541f09ecb102b73",
+  "text": "3 retouches photo à demander à ChatGPT (sans Photoshop) 📸\n\n1. « Enlève le téléphone de mon selfie miroir. »\n2. « Enlève les gens derrière moi. »\n3. « Fais-en une photo pro pour LinkedIn. »\n\nÀ savoir : l'IA recrée l'image à partir de ta photo, le résultat peut légèrement modifier les détails ou ton visage. Garde toujours l'original.\n\n📌 Enregistre pour tes photos de vacances.\n\n#ia #chatgpt #photo #retouche #astuce",
+  "assets": [
+   {
+    "video": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t09/t09_fr.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 6,
+  "date": "2026-12-08",
+  "time": "12:15",
+  "dueAt": "2026-12-08T12:15:00+01:00",
+  "lang": "fr",
+  "kind": "carousel",
+  "topic": "t11",
+  "channelId": "6b0f37f48541f09ecb102b73",
+  "text": "Ne regarde plus une vidéo de 2 h : l'IA te la résume ⏩\n\n1. « Résume cette vidéo en 5 points. »\n2. « Fais-en un plan d'action étape par étape. »\n3. « À quelle minute il parle de [sujet] ? »\n4. « Fais-moi un quiz pour vérifier. »\n\nGemini accepte directement les liens YouTube. Avec ChatGPT ou Claude, colle la transcription : sous la vidéo, clique sur « Afficher la transcription ».\n\n📌 Enregistre pour ta prochaine vidéo trop longue.\n\n#ia #chatgpt #youtube #productivite #astuce",
+  "assets": [
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t11/t11_carrousel_fr_1.jpg",
+     "metadata": {
+      "altText": "Ne regarde plus une vidéo de 2 h"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t11/t11_carrousel_fr_2.jpg",
+     "metadata": {
+      "altText": "Ne regarde plus une vidéo de 2 h"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t11/t11_carrousel_fr_3.jpg",
+     "metadata": {
+      "altText": "Ne regarde plus une vidéo de 2 h"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t11/t11_carrousel_fr_4.jpg",
+     "metadata": {
+      "altText": "Ne regarde plus une vidéo de 2 h"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t11/t11_carrousel_fr_5.jpg",
+     "metadata": {
+      "altText": "Ne regarde plus une vidéo de 2 h"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t11/t11_carrousel_fr_6.jpg",
+     "metadata": {
+      "altText": "Ne regarde plus une vidéo de 2 h"
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 6,
+  "date": "2026-12-08",
+  "time": "23:30",
+  "dueAt": "2026-12-08T23:30:00+01:00",
+  "lang": "en",
+  "kind": "reel",
+  "topic": "t09",
+  "channelId": "6b0f37778541f09ecb101d18",
+  "text": "3 photo edits to ask ChatGPT for (no Photoshop) 📸\n\n1. \"Remove the phone from my mirror selfie.\"\n2. \"Remove the people behind me.\"\n3. \"Make it a pro LinkedIn photo.\"\n\nHeads up: the AI recreates the image from your photo, so details or your face can shift slightly. Always keep the original.\n\n📌 Save this for your vacation pics.\n\n#ai #chatgpt #photoediting #aitools #lifehacks",
+  "assets": [
+   {
+    "video": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t09/t09_en.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 6,
+  "date": "2026-12-08",
+  "time": "15:00",
+  "dueAt": "2026-12-08T15:00:00+01:00",
+  "lang": "en",
+  "kind": "carousel",
+  "topic": "t11",
+  "channelId": "6b0f37778541f09ecb101d18",
+  "text": "Don't watch a 2-hour video: let AI sum it up ⏩\n\n1. \"Summarize this video in 5 points.\"\n2. \"Turn it into a step-by-step action plan.\"\n3. \"At what minute does he talk about [topic]?\"\n4. \"Quiz me to check I got it.\"\n\nGemini takes YouTube links directly. With ChatGPT or Claude, paste the transcript: under the video, click \"Show transcript\".\n\n📌 Save this for your next long video.\n\n#ai #chatgpt #youtube #productivity #aitools",
+  "assets": [
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t11/t11_carrousel_en_1.jpg",
+     "metadata": {
+      "altText": "Don't watch a 2-hour video"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t11/t11_carrousel_en_2.jpg",
+     "metadata": {
+      "altText": "Don't watch a 2-hour video"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t11/t11_carrousel_en_3.jpg",
+     "metadata": {
+      "altText": "Don't watch a 2-hour video"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t11/t11_carrousel_en_4.jpg",
+     "metadata": {
+      "altText": "Don't watch a 2-hour video"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t11/t11_carrousel_en_5.jpg",
+     "metadata": {
+      "altText": "Don't watch a 2-hour video"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t11/t11_carrousel_en_6.jpg",
+     "metadata": {
+      "altText": "Don't watch a 2-hour video"
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 7,
+  "date": "2026-12-09",
+  "time": "18:30",
+  "dueAt": "2026-12-09T18:30:00+01:00",
+  "lang": "fr",
+  "kind": "reel",
+  "topic": "t12",
+  "channelId": "6b0f37f48541f09ecb102b73",
+  "text": "Vol en retard ? Tu as peut-être droit à 250 à 600 €, et l'IA écrit ta demande ✈️\n\n1. Donne ton trajet et ton retard → il calcule ton indemnisation.\n2. Il rédige la réclamation à la compagnie.\n3. Il vérifie si leur excuse de « circonstances extraordinaires » tient.\n4. Pas de réponse ? Il t'explique les recours.\n\nRèglement européen 261/2004 : à partir de 3 h de retard à l'arrivée, l'indemnisation est en général de 250 € (moins de 1 500 km), 400 € (1 500 à 3 500 km) ou 600 € (plus de 3 500 km), sauf circonstances extraordinaires comme la météo. Valable pour les vols au départ de l'UE ou de la Suisse, et pour les vols vers l'UE avec une compagnie européenne.\n\n📤 Envoie ça à ton pote qui voyage tout le temps.\n\n#ia #chatgpt #voyage #argent #astuce",
+  "assets": [
+   {
+    "video": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t12/t12_fr.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 7,
+  "date": "2026-12-09",
+  "time": "12:15",
+  "dueAt": "2026-12-09T12:15:00+01:00",
+  "lang": "fr",
+  "kind": "carousel",
+  "topic": "t13",
+  "channelId": "6b0f37f48541f09ecb102b73",
+  "text": "Ne jette pas ton vieil iPad : l'IA lui trouve une 2e vie ♻️\n\n1. « Que faire de mon vieil iPad qui rame ? » → 5 idées adaptées à ton modèle.\n2. Un cadre photo numérique avec tes souvenirs.\n3. Un écran de cuisine pour tes recettes.\n4. Une caméra pour surveiller ton animal, avec une appli gratuite.\n\nMarche aussi avec un vieux téléphone.\n📌 Enregistre avant de vider tes tiroirs.\n\n#ia #chatgpt #recyclage #astuce #tech",
+  "assets": [
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t13/t13_carrousel_fr_1.jpg",
+     "metadata": {
+      "altText": "Ne jette pas ton vieil iPad"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t13/t13_carrousel_fr_2.jpg",
+     "metadata": {
+      "altText": "Ne jette pas ton vieil iPad"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t13/t13_carrousel_fr_3.jpg",
+     "metadata": {
+      "altText": "Ne jette pas ton vieil iPad"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t13/t13_carrousel_fr_4.jpg",
+     "metadata": {
+      "altText": "Ne jette pas ton vieil iPad"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t13/t13_carrousel_fr_5.jpg",
+     "metadata": {
+      "altText": "Ne jette pas ton vieil iPad"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t13/t13_carrousel_fr_6.jpg",
+     "metadata": {
+      "altText": "Ne jette pas ton vieil iPad"
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 7,
+  "date": "2026-12-09",
+  "time": "23:30",
+  "dueAt": "2026-12-09T23:30:00+01:00",
+  "lang": "en",
+  "kind": "reel",
+  "topic": "t12",
+  "channelId": "6b0f37778541f09ecb101d18",
+  "text": "Flight delayed? You might be owed €250 to €600, and AI writes the claim ✈️\n\n1. Give your route and delay → it works out what you're owed.\n2. It drafts the claim to the airline.\n3. It checks whether their \"extraordinary circumstances\" excuse holds up.\n4. No reply? It walks you through your next steps.\n\nUnder EU rule 261/2004, arriving 3+ hours late usually means €250 (under 1,500 km), €400 (1,500 to 3,500 km) or €600 (over 3,500 km), unless there were extraordinary circumstances like bad weather. It covers flights leaving the EU, and flights into the EU on an EU airline. The UK has its own version. US domestic flights aren't covered.\n\n📤 Send this to the friend who's always flying.\n\n#ai #chatgpt #travelhacks #moneyhacks #aitools",
+  "assets": [
+   {
+    "video": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t12/t12_en.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 7,
+  "date": "2026-12-09",
+  "time": "15:00",
+  "dueAt": "2026-12-09T15:00:00+01:00",
+  "lang": "en",
+  "kind": "carousel",
+  "topic": "t13",
+  "channelId": "6b0f37778541f09ecb101d18",
+  "text": "Don't toss your old iPad: AI gives it a second life ♻️\n\n1. \"What can I do with my slow old iPad?\" → 5 ideas for your model.\n2. A digital photo frame for your memories.\n3. A kitchen screen for recipes.\n4. A pet camera, with a free app.\n\nWorks with an old phone too.\n📌 Save this before you clear out your drawers.\n\n#ai #chatgpt #upcycle #techhacks #lifehacks",
+  "assets": [
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t13/t13_carrousel_en_1.jpg",
+     "metadata": {
+      "altText": "Don't toss your old iPad"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t13/t13_carrousel_en_2.jpg",
+     "metadata": {
+      "altText": "Don't toss your old iPad"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t13/t13_carrousel_en_3.jpg",
+     "metadata": {
+      "altText": "Don't toss your old iPad"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t13/t13_carrousel_en_4.jpg",
+     "metadata": {
+      "altText": "Don't toss your old iPad"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t13/t13_carrousel_en_5.jpg",
+     "metadata": {
+      "altText": "Don't toss your old iPad"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t13/t13_carrousel_en_6.jpg",
+     "metadata": {
+      "altText": "Don't toss your old iPad"
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 8,
+  "date": "2026-12-10",
+  "time": "18:30",
+  "dueAt": "2026-12-10T18:30:00+01:00",
+  "lang": "fr",
+  "kind": "reel",
+  "topic": "t02",
+  "channelId": "6b0f37f48541f09ecb102b73",
+  "text": "En voyage, envoie ces 4 photos à ChatGPT ✈️\n\n1. Un menu en langue étrangère → chaque plat traduit et expliqué.\n2. Un panneau → traduit en 2 secondes.\n3. Un plan de métro → ton trajet jusqu'à l'hôtel.\n4. La notice d'un médicament → traduite. Fais toujours confirmer la posologie par un pharmacien.\n\nMarche aussi avec Claude et Gemini.\n📌 Enregistre pour ton prochain voyage.\n\n#ia #chatgpt #voyage #astuce #lifehack",
+  "assets": [
+   {
+    "video": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t02/t02_fr.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 8,
+  "date": "2026-12-10",
+  "time": "12:15",
+  "dueAt": "2026-12-10T12:15:00+01:00",
+  "lang": "fr",
+  "kind": "carousel",
+  "topic": "t01",
+  "channelId": "6b0f37f48541f09ecb102b73",
+  "text": "5 photos à envoyer à ChatGPT (tu vas t'en servir tous les jours) 📸\n\n1. Ton frigo → « Je cuisine quoi avec ça ? » : des recettes avec ce que tu as déjà.\n2. Un voyant allumé sur ton tableau de bord → ce qu'il veut dire et s'il faut s'arrêter. En cas de doute, appelle un garage.\n3. Ta plante qui dépérit → le diagnostic et quoi faire.\n4. L'addition du resto → qui doit combien, en 5 secondes.\n5. L'étiquette d'un vêtement → les symboles de lavage traduits.\n\nMarche aussi avec Claude et Gemini.\n📌 Enregistre pour cette semaine, et suis le compte pour 1 astuce IA par jour.\n\n#ia #chatgpt #astuce #lifehack #astucesduquotidien",
+  "assets": [
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/reel3/reel3_carrousel_fr_1.jpg",
+     "metadata": {
+      "altText": "5 photos à envoyer à ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/reel3/reel3_carrousel_fr_2.jpg",
+     "metadata": {
+      "altText": "5 photos à envoyer à ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/reel3/reel3_carrousel_fr_3.jpg",
+     "metadata": {
+      "altText": "5 photos à envoyer à ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/reel3/reel3_carrousel_fr_4.jpg",
+     "metadata": {
+      "altText": "5 photos à envoyer à ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/reel3/reel3_carrousel_fr_5.jpg",
+     "metadata": {
+      "altText": "5 photos à envoyer à ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/reel3/reel3_carrousel_fr_6.jpg",
+     "metadata": {
+      "altText": "5 photos à envoyer à ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/reel3/reel3_carrousel_fr_7.jpg",
+     "metadata": {
+      "altText": "5 photos à envoyer à ChatGPT"
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 8,
+  "date": "2026-12-10",
+  "time": "23:30",
+  "dueAt": "2026-12-10T23:30:00+01:00",
+  "lang": "en",
+  "kind": "reel",
+  "topic": "t02",
+  "channelId": "6b0f37778541f09ecb101d18",
+  "text": "Traveling? Send these 4 photos to ChatGPT ✈️\n\n1. A menu in another language → every dish translated and explained.\n2. A street sign → translated in 2 seconds.\n3. A metro map → your route to the hotel.\n4. A medicine leaflet → translated. Always confirm the dose with a pharmacist.\n\nWorks with Claude and Gemini too.\n📌 Save this for your next trip.\n\n#ai #chatgpt #travelhacks #lifehacks #aitools",
+  "assets": [
+   {
+    "video": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t02/t02_en.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 8,
+  "date": "2026-12-10",
+  "time": "15:00",
+  "dueAt": "2026-12-10T15:00:00+01:00",
+  "lang": "en",
+  "kind": "carousel",
+  "topic": "t01",
+  "channelId": "6b0f37778541f09ecb101d18",
+  "text": "5 photos to send to ChatGPT (you'll use this every day) 📸\n\n1. Your fridge → \"What can I cook with this?\": recipes from what you already have.\n2. A dashboard warning light → what it means and whether to pull over. When in doubt, call a mechanic.\n3. A dying plant → the diagnosis and the fix.\n4. The restaurant bill → who owes what, in 5 seconds.\n5. A clothing label → laundry symbols decoded.\n\nWorks with Claude and Gemini too.\n📌 Save this for the week, and follow for 1 AI tip a day.\n\n#ai #chatgpt #lifehacks #aitools #tipsandtricks",
+  "assets": [
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/reel3/reel3_carrousel_en_1.jpg",
+     "metadata": {
+      "altText": "5 photos to send to ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/reel3/reel3_carrousel_en_2.jpg",
+     "metadata": {
+      "altText": "5 photos to send to ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/reel3/reel3_carrousel_en_3.jpg",
+     "metadata": {
+      "altText": "5 photos to send to ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/reel3/reel3_carrousel_en_4.jpg",
+     "metadata": {
+      "altText": "5 photos to send to ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/reel3/reel3_carrousel_en_5.jpg",
+     "metadata": {
+      "altText": "5 photos to send to ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/reel3/reel3_carrousel_en_6.jpg",
+     "metadata": {
+      "altText": "5 photos to send to ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/reel3/reel3_carrousel_en_7.jpg",
+     "metadata": {
+      "altText": "5 photos to send to ChatGPT"
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 9,
+  "date": "2026-12-11",
+  "time": "18:30",
+  "dueAt": "2026-12-11T18:30:00+01:00",
+  "lang": "fr",
+  "kind": "reel",
+  "topic": "t07",
+  "channelId": "6b0f37f48541f09ecb102b73",
+  "text": "Fais effacer tes données d'Internet : l'IA écrit les demandes pour toi 🧹\n\n1. « Écris une demande d'effacement RGPD pour ce site. »\n2. « Quels types de sites ont sûrement mes données ? »\n3. « Fais la même demande pour ces 10 sites. »\n4. Pas de réponse ? Il rédige la relance, puis t'explique comment porter plainte.\n\nLe RGPD te donne le droit de demander l'effacement de tes données (article 17), et l'entreprise doit répondre dans un délai d'un mois. Sans réponse, tu peux saisir la CNIL (en Suisse : le PFPDT).\n\n📌 Enregistre pour t'y mettre ce week-end.\n\n#ia #chatgpt #rgpd #vieprivee #astuce",
+  "assets": [
+   {
+    "video": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t07/t07_fr.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 9,
+  "date": "2026-12-11",
+  "time": "12:15",
+  "dueAt": "2026-12-11T12:15:00+01:00",
+  "lang": "fr",
+  "kind": "carousel",
+  "topic": "t08",
+  "channelId": "6b0f37f48541f09ecb102b73",
+  "text": "L'IA trouve LE cadeau de Noël en 30 secondes 🎁\n\n1. Décris la personne + ton budget → 5 idées personnalisées.\n2. « Rien de matériel, plutôt une expérience. »\n3. « Écris un petit mot à mettre avec. »\n4. En retard ? « Idées à acheter près de chez moi demain. »\n\nMarche aussi avec Claude et Gemini.\n📤 Envoie ça à celui qui fait ses cadeaux le 24.\n\n#ia #chatgpt #noel #cadeau #astuce",
+  "assets": [
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t08/t08_carrousel_fr_1.jpg",
+     "metadata": {
+      "altText": "L'IA trouve LE cadeau de Noël"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t08/t08_carrousel_fr_2.jpg",
+     "metadata": {
+      "altText": "L'IA trouve LE cadeau de Noël"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t08/t08_carrousel_fr_3.jpg",
+     "metadata": {
+      "altText": "L'IA trouve LE cadeau de Noël"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t08/t08_carrousel_fr_4.jpg",
+     "metadata": {
+      "altText": "L'IA trouve LE cadeau de Noël"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t08/t08_carrousel_fr_5.jpg",
+     "metadata": {
+      "altText": "L'IA trouve LE cadeau de Noël"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t08/t08_carrousel_fr_6.jpg",
+     "metadata": {
+      "altText": "L'IA trouve LE cadeau de Noël"
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 9,
+  "date": "2026-12-11",
+  "time": "23:30",
+  "dueAt": "2026-12-11T23:30:00+01:00",
+  "lang": "en",
+  "kind": "reel",
+  "topic": "t07",
+  "channelId": "6b0f37778541f09ecb101d18",
+  "text": "Get your data wiped off the web: AI writes the requests for you 🧹\n\n1. \"Write a data deletion request for this site.\"\n2. \"What kinds of sites probably have my data?\"\n3. \"Write the same request for these 10 sites.\"\n4. No reply? It drafts the follow-up and explains how to complain.\n\nIn the EU and UK, GDPR gives you the right to erasure, and companies must reply within a month. California residents have similar deletion rights under the CCPA.\n\n📌 Save this for the weekend.\n\n#ai #chatgpt #privacy #gdpr #aitools",
+  "assets": [
+   {
+    "video": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t07/t07_en.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 9,
+  "date": "2026-12-11",
+  "time": "15:00",
+  "dueAt": "2026-12-11T15:00:00+01:00",
+  "lang": "en",
+  "kind": "carousel",
+  "topic": "t08",
+  "channelId": "6b0f37778541f09ecb101d18",
+  "text": "AI finds THE perfect gift in 30 seconds 🎁\n\n1. Describe the person + your budget → 5 personal ideas.\n2. \"Nothing physical, more of an experience.\"\n3. \"Write a short note to go with it.\"\n4. Running late? \"Ideas I can buy locally tomorrow.\"\n\nWorks with Claude and Gemini too.\n📤 Send this to the friend who shops on Dec 24.\n\n#ai #chatgpt #christmasgifts #giftideas #aitools",
+  "assets": [
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t08/t08_carrousel_en_1.jpg",
+     "metadata": {
+      "altText": "AI finds THE perfect gift"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t08/t08_carrousel_en_2.jpg",
+     "metadata": {
+      "altText": "AI finds THE perfect gift"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t08/t08_carrousel_en_3.jpg",
+     "metadata": {
+      "altText": "AI finds THE perfect gift"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t08/t08_carrousel_en_4.jpg",
+     "metadata": {
+      "altText": "AI finds THE perfect gift"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t08/t08_carrousel_en_5.jpg",
+     "metadata": {
+      "altText": "AI finds THE perfect gift"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t08/t08_carrousel_en_6.jpg",
+     "metadata": {
+      "altText": "AI finds THE perfect gift"
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 10,
+  "date": "2026-12-12",
+  "time": "18:30",
+  "dueAt": "2026-12-12T18:30:00+01:00",
+  "lang": "fr",
+  "kind": "reel",
+  "topic": "t10",
+  "channelId": "6b0f37f48541f09ecb102b73",
+  "text": "Ton PC rame ? Montre ces 3 captures à ChatGPT 💻\n\n1. Le gestionnaire des tâches (Ctrl + Maj + Échap) → le programme qui ralentit tout.\n2. L'onglet « Démarrage » → ceux que tu peux désactiver sans risque.\n3. Le stockage → ce que tu peux supprimer pour libérer de la place.\n\nDemande-lui toujours si un programme est sûr à désactiver avant de le faire.\n📌 Enregistre pour la prochaine fois que ton PC rame.\n\n#ia #chatgpt #pc #astuce #informatique",
+  "assets": [
+   {
+    "video": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t10/t10_fr.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 10,
+  "date": "2026-12-12",
+  "time": "12:15",
+  "dueAt": "2026-12-12T12:15:00+01:00",
+  "lang": "fr",
+  "kind": "carousel",
+  "topic": "t06",
+  "channelId": "6b0f37f48541f09ecb102b73",
+  "text": "Ton Wi-Fi rame ? Envoie ces 4 captures à ChatGPT 📶\n\n1. Ton test de débit → il te dit si c'est normal par rapport à ton offre.\n2. Une photo de ta pièce → le meilleur emplacement pour la box.\n3. La page de réglages de ta box → quoi changer, expliqué simplement.\n4. La liste des appareils connectés → repère ceux que tu ne connais pas.\n\nMarche aussi avec Claude et Gemini.\n📌 Enregistre pour la prochaine fois que ça coupe.\n\n#ia #chatgpt #wifi #astuce #lifehack",
+  "assets": [
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t06/t06_carrousel_fr_1.jpg",
+     "metadata": {
+      "altText": "Ton Wi-Fi rame ? Demande à ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t06/t06_carrousel_fr_2.jpg",
+     "metadata": {
+      "altText": "Ton Wi-Fi rame ? Demande à ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t06/t06_carrousel_fr_3.jpg",
+     "metadata": {
+      "altText": "Ton Wi-Fi rame ? Demande à ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t06/t06_carrousel_fr_4.jpg",
+     "metadata": {
+      "altText": "Ton Wi-Fi rame ? Demande à ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t06/t06_carrousel_fr_5.jpg",
+     "metadata": {
+      "altText": "Ton Wi-Fi rame ? Demande à ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t06/t06_carrousel_fr_6.jpg",
+     "metadata": {
+      "altText": "Ton Wi-Fi rame ? Demande à ChatGPT"
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 10,
+  "date": "2026-12-12",
+  "time": "23:30",
+  "dueAt": "2026-12-12T23:30:00+01:00",
+  "lang": "en",
+  "kind": "reel",
+  "topic": "t10",
+  "channelId": "6b0f37778541f09ecb101d18",
+  "text": "Slow PC? Show these 3 screenshots to ChatGPT 💻\n\n1. Task Manager (Ctrl + Shift + Esc) → the app slowing everything down.\n2. The Startup tab → what you can safely disable.\n3. Storage → what you can delete to free up space.\n\nAlways ask whether something is safe to disable before you do it.\n📌 Save this for the next time your PC lags.\n\n#ai #chatgpt #pctips #techhacks #aitools",
+  "assets": [
+   {
+    "video": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t10/t10_en.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 10,
+  "date": "2026-12-12",
+  "time": "15:00",
+  "dueAt": "2026-12-12T15:00:00+01:00",
+  "lang": "en",
+  "kind": "carousel",
+  "topic": "t06",
+  "channelId": "6b0f37778541f09ecb101d18",
+  "text": "Slow Wi-Fi? Send these 4 screenshots to ChatGPT 📶\n\n1. Your speed test → is it normal for your plan?\n2. A photo of your room → the best spot for the router.\n3. Your router settings page → what to change, in plain words.\n4. Your connected-devices list → spot anything you don't recognize.\n\nWorks with Claude and Gemini too.\n📌 Save this for the next time it drops.\n\n#ai #chatgpt #wifi #techhacks #lifehacks",
+  "assets": [
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t06/t06_carrousel_en_1.jpg",
+     "metadata": {
+      "altText": "Slow Wi-Fi? Ask ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t06/t06_carrousel_en_2.jpg",
+     "metadata": {
+      "altText": "Slow Wi-Fi? Ask ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t06/t06_carrousel_en_3.jpg",
+     "metadata": {
+      "altText": "Slow Wi-Fi? Ask ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t06/t06_carrousel_en_4.jpg",
+     "metadata": {
+      "altText": "Slow Wi-Fi? Ask ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t06/t06_carrousel_en_5.jpg",
+     "metadata": {
+      "altText": "Slow Wi-Fi? Ask ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t06/t06_carrousel_en_6.jpg",
+     "metadata": {
+      "altText": "Slow Wi-Fi? Ask ChatGPT"
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 11,
+  "date": "2026-12-13",
+  "time": "18:30",
+  "dueAt": "2026-12-13T18:30:00+01:00",
+  "lang": "fr",
+  "kind": "reel",
+  "topic": "t04",
+  "channelId": "6b0f37f48541f09ecb102b73",
+  "text": "Teste ton idée de business sur 100 faux clients, gratuitement 🧪\n\n1. « Joue 100 clients différents face à mon idée : … »\n2. « Quelles objections reviennent le plus ? »\n3. « Combien serais-tu prêt à payer, et pourquoi ? »\n4. « Qui est le client le plus enthousiaste ? »\n\n⚠️ C'est une simulation, pas une vraie étude de marché : utilise-la pour préparer tes questions, puis vérifie avec de vraies personnes.\n\n📌 Enregistre pour ta prochaine idée.\n\n#ia #chatgpt #entrepreneur #business #astuce",
+  "assets": [
+   {
+    "video": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t04/t04_fr.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 11,
+  "date": "2026-12-13",
+  "time": "12:15",
+  "dueAt": "2026-12-13T12:15:00+01:00",
+  "lang": "fr",
+  "kind": "carousel",
+  "topic": "t05",
+  "channelId": "6b0f37f48541f09ecb102b73",
+  "text": "Donne ta date de naissance à ChatGPT et demande-lui ces 4 choses 🎂\n\n1. Ce qui s'est passé dans le monde ce jour-là.\n2. La chanson n°1 cette semaine-là.\n3. Le prix d'une baguette cette année-là.\n4. Le nombre exact de jours que tu as vécus.\n\nL'IA peut se tromper sur certains détails : vérifie avant de partager.\n📤 Envoie ça à quelqu'un qui fête bientôt son anniversaire.\n\n#ia #chatgpt #anniversaire #fun #astuce",
+  "assets": [
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t05/t05_carrousel_fr_1.jpg",
+     "metadata": {
+      "altText": "Ta date de naissance + ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t05/t05_carrousel_fr_2.jpg",
+     "metadata": {
+      "altText": "Ta date de naissance + ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t05/t05_carrousel_fr_3.jpg",
+     "metadata": {
+      "altText": "Ta date de naissance + ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t05/t05_carrousel_fr_4.jpg",
+     "metadata": {
+      "altText": "Ta date de naissance + ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t05/t05_carrousel_fr_5.jpg",
+     "metadata": {
+      "altText": "Ta date de naissance + ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t05/t05_carrousel_fr_6.jpg",
+     "metadata": {
+      "altText": "Ta date de naissance + ChatGPT"
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 11,
+  "date": "2026-12-13",
+  "time": "23:30",
+  "dueAt": "2026-12-13T23:30:00+01:00",
+  "lang": "en",
+  "kind": "reel",
+  "topic": "t04",
+  "channelId": "6b0f37778541f09ecb101d18",
+  "text": "Test your business idea on 100 fake customers, for free 🧪\n\n1. \"Play 100 different customers reacting to my idea: …\"\n2. \"Which objections come up most?\"\n3. \"How much would you pay, and why?\"\n4. \"Who's the most excited customer?\"\n\n⚠️ It's a simulation, not real market research: use it to sharpen your questions, then check with real people.\n\n📌 Save this for your next idea.\n\n#ai #chatgpt #entrepreneur #startup #aitools",
+  "assets": [
+   {
+    "video": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t04/t04_en.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 11,
+  "date": "2026-12-13",
+  "time": "15:00",
+  "dueAt": "2026-12-13T15:00:00+01:00",
+  "lang": "en",
+  "kind": "carousel",
+  "topic": "t05",
+  "channelId": "6b0f37778541f09ecb101d18",
+  "text": "Give ChatGPT your birthday and ask it these 4 things 🎂\n\n1. What happened in the world that day.\n2. The #1 song that week.\n3. What a gallon of milk cost that year.\n4. Exactly how many days you've been alive.\n\nAI can get details wrong, so double-check before you share.\n📤 Send this to someone with a birthday coming up.\n\n#ai #chatgpt #birthday #funfacts #aitools",
+  "assets": [
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t05/t05_carrousel_en_1.jpg",
+     "metadata": {
+      "altText": "Your birthday + ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t05/t05_carrousel_en_2.jpg",
+     "metadata": {
+      "altText": "Your birthday + ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t05/t05_carrousel_en_3.jpg",
+     "metadata": {
+      "altText": "Your birthday + ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t05/t05_carrousel_en_4.jpg",
+     "metadata": {
+      "altText": "Your birthday + ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t05/t05_carrousel_en_5.jpg",
+     "metadata": {
+      "altText": "Your birthday + ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t05/t05_carrousel_en_6.jpg",
+     "metadata": {
+      "altText": "Your birthday + ChatGPT"
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 12,
+  "date": "2026-12-14",
+  "time": "18:30",
+  "dueAt": "2026-12-14T18:30:00+01:00",
+  "lang": "fr",
+  "kind": "reel",
+  "topic": "t14",
+  "channelId": "6b0f37f48541f09ecb102b73",
+  "text": "Tu paies trop ? Montre ces 3 documents à ChatGPT 💸\n\n1. Ta facture de téléphone ou d'internet → les options que tu paies sans t'en servir.\n2. Ton relevé bancaire → la liste de tes abonnements, même les oubliés.\n3. Ton contrat → le préavis et la lettre de résiliation prête à envoyer.\n\n⚠️ Avant d'envoyer, masque ton nom, ton adresse, ton IBAN et tes numéros de compte.\n📌 Enregistre pour ton prochain point budget.\n\n#ia #chatgpt #budget #argent #astuce",
+  "assets": [
+   {
+    "video": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t14/t14_fr.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 12,
+  "date": "2026-12-14",
+  "time": "12:15",
+  "dueAt": "2026-12-14T12:15:00+01:00",
+  "lang": "fr",
+  "kind": "carousel",
+  "topic": "t03",
+  "channelId": "6b0f37f48541f09ecb102b73",
+  "text": "Vends tes affaires avec ChatGPT (annonce + prix en 30 secondes) 💸\n\n1. Envoie 3 photos de l'objet → il écrit l'annonce complète.\n2. Demande une fourchette de prix pour Vinted ou Leboncoin.\n3. Fais-lui écrire 3 titres accrocheurs.\n4. Une offre trop basse ? Il rédige une réponse polie pour négocier.\n\nMarche aussi avec Claude et Gemini.\n📌 Enregistre pour ton prochain tri.\n\n#ia #chatgpt #vinted #astuce #argent",
+  "assets": [
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t03/t03_carrousel_fr_1.jpg",
+     "metadata": {
+      "altText": "Vends tes affaires avec ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t03/t03_carrousel_fr_2.jpg",
+     "metadata": {
+      "altText": "Vends tes affaires avec ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t03/t03_carrousel_fr_3.jpg",
+     "metadata": {
+      "altText": "Vends tes affaires avec ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t03/t03_carrousel_fr_4.jpg",
+     "metadata": {
+      "altText": "Vends tes affaires avec ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t03/t03_carrousel_fr_5.jpg",
+     "metadata": {
+      "altText": "Vends tes affaires avec ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t03/t03_carrousel_fr_6.jpg",
+     "metadata": {
+      "altText": "Vends tes affaires avec ChatGPT"
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 12,
+  "date": "2026-12-14",
+  "time": "23:30",
+  "dueAt": "2026-12-14T23:30:00+01:00",
+  "lang": "en",
+  "kind": "reel",
+  "topic": "t14",
+  "channelId": "6b0f37778541f09ecb101d18",
+  "text": "Overpaying? Show these 3 documents to ChatGPT 💸\n\n1. Your phone or internet bill → add-ons you pay for but never use.\n2. Your bank statement → every subscription, even the forgotten ones.\n3. Your contract → the notice period and a ready-to-send cancellation letter.\n\n⚠️ Before sending, blur your name, address and account numbers.\n📌 Save this for your next budget check.\n\n#ai #chatgpt #budgeting #moneyhacks #aitools",
+  "assets": [
+   {
+    "video": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t14/t14_en.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 12,
+  "date": "2026-12-14",
+  "time": "15:00",
+  "dueAt": "2026-12-14T15:00:00+01:00",
+  "lang": "en",
+  "kind": "carousel",
+  "topic": "t03",
+  "channelId": "6b0f37778541f09ecb101d18",
+  "text": "Sell your stuff with ChatGPT (listing + price in 30 seconds) 💸\n\n1. Send 3 photos → it writes the full listing.\n2. Ask for a price range for eBay or Marketplace.\n3. Get 3 eye-catching titles.\n4. Lowball offer? It drafts a polite counter.\n\nWorks with Claude and Gemini too.\n📌 Save this for your next declutter.\n\n#ai #chatgpt #sidehustle #declutter #aitools",
+  "assets": [
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t03/t03_carrousel_en_1.jpg",
+     "metadata": {
+      "altText": "Sell your stuff with ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t03/t03_carrousel_en_2.jpg",
+     "metadata": {
+      "altText": "Sell your stuff with ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t03/t03_carrousel_en_3.jpg",
+     "metadata": {
+      "altText": "Sell your stuff with ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t03/t03_carrousel_en_4.jpg",
+     "metadata": {
+      "altText": "Sell your stuff with ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t03/t03_carrousel_en_5.jpg",
+     "metadata": {
+      "altText": "Sell your stuff with ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t03/t03_carrousel_en_6.jpg",
+     "metadata": {
+      "altText": "Sell your stuff with ChatGPT"
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 13,
+  "date": "2026-12-15",
+  "time": "18:30",
+  "dueAt": "2026-12-15T18:30:00+01:00",
+  "lang": "fr",
+  "kind": "reel",
+  "topic": "t11",
+  "channelId": "6b0f37f48541f09ecb102b73",
+  "text": "Ne regarde plus une vidéo de 2 h : l'IA te la résume ⏩\n\n1. « Résume cette vidéo en 5 points. »\n2. « Fais-en un plan d'action étape par étape. »\n3. « À quelle minute il parle de [sujet] ? »\n4. « Fais-moi un quiz pour vérifier. »\n\nGemini accepte directement les liens YouTube. Avec ChatGPT ou Claude, colle la transcription : sous la vidéo, clique sur « Afficher la transcription ».\n\n📌 Enregistre pour ta prochaine vidéo trop longue.\n\n#ia #chatgpt #youtube #productivite #astuce",
+  "assets": [
+   {
+    "video": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t11/t11_fr.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 13,
+  "date": "2026-12-15",
+  "time": "12:15",
+  "dueAt": "2026-12-15T12:15:00+01:00",
+  "lang": "fr",
+  "kind": "carousel",
+  "topic": "t09",
+  "channelId": "6b0f37f48541f09ecb102b73",
+  "text": "3 retouches photo à demander à ChatGPT (sans Photoshop) 📸\n\n1. « Enlève le téléphone de mon selfie miroir. »\n2. « Enlève les gens derrière moi. »\n3. « Fais-en une photo pro pour LinkedIn. »\n\nÀ savoir : l'IA recrée l'image à partir de ta photo, le résultat peut légèrement modifier les détails ou ton visage. Garde toujours l'original.\n\n📌 Enregistre pour tes photos de vacances.\n\n#ia #chatgpt #photo #retouche #astuce",
+  "assets": [
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t09/t09_carrousel_fr_1.jpg",
+     "metadata": {
+      "altText": "3 retouches photo dans ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t09/t09_carrousel_fr_2.jpg",
+     "metadata": {
+      "altText": "3 retouches photo dans ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t09/t09_carrousel_fr_3.jpg",
+     "metadata": {
+      "altText": "3 retouches photo dans ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t09/t09_carrousel_fr_4.jpg",
+     "metadata": {
+      "altText": "3 retouches photo dans ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t09/t09_carrousel_fr_5.jpg",
+     "metadata": {
+      "altText": "3 retouches photo dans ChatGPT"
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 13,
+  "date": "2026-12-15",
+  "time": "23:30",
+  "dueAt": "2026-12-15T23:30:00+01:00",
+  "lang": "en",
+  "kind": "reel",
+  "topic": "t11",
+  "channelId": "6b0f37778541f09ecb101d18",
+  "text": "Don't watch a 2-hour video: let AI sum it up ⏩\n\n1. \"Summarize this video in 5 points.\"\n2. \"Turn it into a step-by-step action plan.\"\n3. \"At what minute does he talk about [topic]?\"\n4. \"Quiz me to check I got it.\"\n\nGemini takes YouTube links directly. With ChatGPT or Claude, paste the transcript: under the video, click \"Show transcript\".\n\n📌 Save this for your next long video.\n\n#ai #chatgpt #youtube #productivity #aitools",
+  "assets": [
+   {
+    "video": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t11/t11_en.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 13,
+  "date": "2026-12-15",
+  "time": "15:00",
+  "dueAt": "2026-12-15T15:00:00+01:00",
+  "lang": "en",
+  "kind": "carousel",
+  "topic": "t09",
+  "channelId": "6b0f37778541f09ecb101d18",
+  "text": "3 photo edits to ask ChatGPT for (no Photoshop) 📸\n\n1. \"Remove the phone from my mirror selfie.\"\n2. \"Remove the people behind me.\"\n3. \"Make it a pro LinkedIn photo.\"\n\nHeads up: the AI recreates the image from your photo, so details or your face can shift slightly. Always keep the original.\n\n📌 Save this for your vacation pics.\n\n#ai #chatgpt #photoediting #aitools #lifehacks",
+  "assets": [
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t09/t09_carrousel_en_1.jpg",
+     "metadata": {
+      "altText": "3 photo edits in ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t09/t09_carrousel_en_2.jpg",
+     "metadata": {
+      "altText": "3 photo edits in ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t09/t09_carrousel_en_3.jpg",
+     "metadata": {
+      "altText": "3 photo edits in ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t09/t09_carrousel_en_4.jpg",
+     "metadata": {
+      "altText": "3 photo edits in ChatGPT"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t09/t09_carrousel_en_5.jpg",
+     "metadata": {
+      "altText": "3 photo edits in ChatGPT"
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 14,
+  "date": "2026-12-16",
+  "time": "18:30",
+  "dueAt": "2026-12-16T18:30:00+01:00",
+  "lang": "fr",
+  "kind": "reel",
+  "topic": "t13",
+  "channelId": "6b0f37f48541f09ecb102b73",
+  "text": "Ne jette pas ton vieil iPad : l'IA lui trouve une 2e vie ♻️\n\n1. « Que faire de mon vieil iPad qui rame ? » → 5 idées adaptées à ton modèle.\n2. Un cadre photo numérique avec tes souvenirs.\n3. Un écran de cuisine pour tes recettes.\n4. Une caméra pour surveiller ton animal, avec une appli gratuite.\n\nMarche aussi avec un vieux téléphone.\n📌 Enregistre avant de vider tes tiroirs.\n\n#ia #chatgpt #recyclage #astuce #tech",
+  "assets": [
+   {
+    "video": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t13/t13_fr.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 14,
+  "date": "2026-12-16",
+  "time": "12:15",
+  "dueAt": "2026-12-16T12:15:00+01:00",
+  "lang": "fr",
+  "kind": "carousel",
+  "topic": "t12",
+  "channelId": "6b0f37f48541f09ecb102b73",
+  "text": "Vol en retard ? Tu as peut-être droit à 250 à 600 €, et l'IA écrit ta demande ✈️\n\n1. Donne ton trajet et ton retard → il calcule ton indemnisation.\n2. Il rédige la réclamation à la compagnie.\n3. Il vérifie si leur excuse de « circonstances extraordinaires » tient.\n4. Pas de réponse ? Il t'explique les recours.\n\nRèglement européen 261/2004 : à partir de 3 h de retard à l'arrivée, l'indemnisation est en général de 250 € (moins de 1 500 km), 400 € (1 500 à 3 500 km) ou 600 € (plus de 3 500 km), sauf circonstances extraordinaires comme la météo. Valable pour les vols au départ de l'UE ou de la Suisse, et pour les vols vers l'UE avec une compagnie européenne.\n\n📤 Envoie ça à ton pote qui voyage tout le temps.\n\n#ia #chatgpt #voyage #argent #astuce",
+  "assets": [
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t12/t12_carrousel_fr_1.jpg",
+     "metadata": {
+      "altText": "Vol en retard ? Jusqu'à 600 €"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t12/t12_carrousel_fr_2.jpg",
+     "metadata": {
+      "altText": "Vol en retard ? Jusqu'à 600 €"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t12/t12_carrousel_fr_3.jpg",
+     "metadata": {
+      "altText": "Vol en retard ? Jusqu'à 600 €"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t12/t12_carrousel_fr_4.jpg",
+     "metadata": {
+      "altText": "Vol en retard ? Jusqu'à 600 €"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t12/t12_carrousel_fr_5.jpg",
+     "metadata": {
+      "altText": "Vol en retard ? Jusqu'à 600 €"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t12/t12_carrousel_fr_6.jpg",
+     "metadata": {
+      "altText": "Vol en retard ? Jusqu'à 600 €"
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 14,
+  "date": "2026-12-16",
+  "time": "23:30",
+  "dueAt": "2026-12-16T23:30:00+01:00",
+  "lang": "en",
+  "kind": "reel",
+  "topic": "t13",
+  "channelId": "6b0f37778541f09ecb101d18",
+  "text": "Don't toss your old iPad: AI gives it a second life ♻️\n\n1. \"What can I do with my slow old iPad?\" → 5 ideas for your model.\n2. A digital photo frame for your memories.\n3. A kitchen screen for recipes.\n4. A pet camera, with a free app.\n\nWorks with an old phone too.\n📌 Save this before you clear out your drawers.\n\n#ai #chatgpt #upcycle #techhacks #lifehacks",
+  "assets": [
+   {
+    "video": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t13/t13_en.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ },
+ {
+  "day": 14,
+  "date": "2026-12-16",
+  "time": "15:00",
+  "dueAt": "2026-12-16T15:00:00+01:00",
+  "lang": "en",
+  "kind": "carousel",
+  "topic": "t12",
+  "channelId": "6b0f37778541f09ecb101d18",
+  "text": "Flight delayed? You might be owed €250 to €600, and AI writes the claim ✈️\n\n1. Give your route and delay → it works out what you're owed.\n2. It drafts the claim to the airline.\n3. It checks whether their \"extraordinary circumstances\" excuse holds up.\n4. No reply? It walks you through your next steps.\n\nUnder EU rule 261/2004, arriving 3+ hours late usually means €250 (under 1,500 km), €400 (1,500 to 3,500 km) or €600 (over 3,500 km), unless there were extraordinary circumstances like bad weather. It covers flights leaving the EU, and flights into the EU on an EU airline. The UK has its own version. US domestic flights aren't covered.\n\n📤 Send this to the friend who's always flying.\n\n#ai #chatgpt #travelhacks #moneyhacks #aitools",
+  "assets": [
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t12/t12_carrousel_en_1.jpg",
+     "metadata": {
+      "altText": "Flight delayed? Up to €600"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t12/t12_carrousel_en_2.jpg",
+     "metadata": {
+      "altText": "Flight delayed? Up to €600"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t12/t12_carrousel_en_3.jpg",
+     "metadata": {
+      "altText": "Flight delayed? Up to €600"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t12/t12_carrousel_en_4.jpg",
+     "metadata": {
+      "altText": "Flight delayed? Up to €600"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t12/t12_carrousel_en_5.jpg",
+     "metadata": {
+      "altText": "Flight delayed? Up to €600"
+     }
+    }
+   },
+   {
+    "image": {
+     "url": "https://raw.githubusercontent.com/jeyzeepro-dot/ai.hackdaily/main/media/t12/t12_carrousel_en_6.jpg",
+     "metadata": {
+      "altText": "Flight delayed? Up to €600"
+     }
+    }
+   }
+  ],
+  "bufferPostId": null,
+  "status": "pending"
+ }
+]
